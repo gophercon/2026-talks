@@ -16,10 +16,10 @@ Prior to this, she built containerized computer vision applications for healthca
 
 She has spoken at major conferences including:
 
-•	2025 GopherCon US: Go with the (Work)Flow: AI-Driven Code Generation for Workflows
-•	2024 GHC Level Up Lab (workshop): Spike Your Application Development Skills with Dapr
-•	2023 OSS: A Guide to Dapr: Open Source APIs & SDKs for Developers
-•	2022 GopherCon US: A Journey Through Integration Testing with Go - What Could Go Wrong?
+- 2025 GopherCon US: Go with the (Work)Flow: AI-Driven Code Generation for Workflows
+- 2024 GHC Level Up Lab (workshop): Spike Your Application Development Skills with Dapr
+- 2023 OSS: A Guide to Dapr: Open Source APIs & SDKs for Developers
+- 2022 GopherCon US: A Journey Through Integration Testing with Go - What Could Go Wrong?
 
 Outside of work, Samantha enjoys staying active, working on various house projects, and attending technical events with her family of “gophers,” including her twin sister.
 
